@@ -1,2 +1,7 @@
 # github-actions-practice
-This repo is for practicing github actions
+
+## Concepts
+
+##1. Workflows
+
+To create a Github actions workflow you need a folder called `/github/workflows`
